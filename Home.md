@@ -4,4 +4,5 @@ Potential datasets:
 
 
 Interesting links : 
-https://www.bordeaux.com/fr/Bordeaux-Magazine/Journal/Education/Les-grands-principes-des-accords-mets-vins-de-Bordeaux
+- https://www.bordeaux.com/fr/Bordeaux-Magazine/Journal/Education/Les-grands-principes-des-accords-mets-vins-de-Bordeaux
+- https://www.bordeaux.com/fr/L-art-de-la-degustation/Frais-Gourmands
